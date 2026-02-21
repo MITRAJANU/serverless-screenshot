@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "This is for using aws lambda to take screenshot using playwright/",
   "main": "index.js",
-  "type": "commonjs",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -22,6 +22,7 @@
     "@aws-sdk/client-s3": "^3.995.0",
     "@aws-sdk/s3-request-presigner": "^3.995.0",
     "@sparticuz/chromium": "^143.0.4",
+    "pdf-lib": "^1.17.1",
     "playwright-core": "^1.58.2"
   }
 }
